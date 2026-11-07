@@ -1,6 +1,6 @@
 baseURL = "https://pepperoni.enriquegomez.me/"
 title = "Pepperoni"
-defaultContentLanguage = "es"
+locale = "es"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
